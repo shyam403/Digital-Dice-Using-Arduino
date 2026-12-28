@@ -32,11 +32,11 @@ The project is designed for Arduino-based software simulation without requiring 
 
 ```text
 Digital-Dice-Using-Arduino/
-├── 01_LED_Blink/
-├── 02_Button_LED_Toggle/
-├── 03_Bitwise_LED_Sequence/
-├── 04_Traffic_Light/
-├── 05_Digital_Dice/
+├── 01_LED_Blink.ino
+├── 02_Button_LED_Toggle.ino
+├── 03_Bitwise_LED_Sequence.ino
+├── 04_Traffic_Light.ino
+├── 05_Digital_Dice.ino
 └── README.md
 ```
 
